@@ -7,11 +7,12 @@
     <title>Simulacro | HTML</title>
 </head>
 
-<body>
+<body style="font-family: 'Monserrat', sans-serif; background-color: var(--color-fondo); color: var(--color-titulos); line-height: 1.6;">
+
     <header class="container-fluid py-3">
         <nav class="navbar navbar-expand-lg bg-white shadow-sm rounded-3 px-3">
             <div class="logo">
-                <img src="./img/logo.png" alt="Logo de la empresa">
+                <img class="img-fluid" src="./img/search.svg" alt="Logo de la empresa" width="10" height="10">
                 <h1>Lex & Orden</h1>
             </div>
             <ul class="nav-links">
@@ -21,31 +22,42 @@
                 <li><a href="#reseñas">Reseñas</a></li>
                 <li><a href="#contacto">Contactos</a></li>
             </ul>
-
+        </nav>
     </header>
 
     <main>
-        <section>
-            <div>
-                <span class="text-uppercase">ASESORIA PENAL & INVESTIGACIÓN PRIVADA</span>
-            <h1>Defensa estratégica respaldada por evidencia real</h1>
-            <p>Combinamos rigor judicial, peritaje policial y análisis investigativo 
+        <section class="inicio">
+            <div class="texto-inicio">
+                <span class="etiqueta">ASESORIA PENAL & INVESTIGACIÓN PRIVADA</span>
+                <h1>Defensa estratégica respaldada por evidencia real</h1>
+                <p>Combinamos rigor judicial, peritaje policial y análisis investigativo 
                 para proteger tus derechos en cada etapa del proceso legal.</p>
+
+                <div class="botones">
+                    <a href="#contacto" class="boton boton-principal">
+                        Solicitar consulta
+                    </a>
+
+                    <a href="#servicios" class="boton boton-secundario">
+                        Ver áreas clave
+                    </a>
+
+                </div>
             </div>
 
-            <div>
+            <div class="imagen-inicio">
                 <img src="./img/courthouse.png" alt="Imagen principal de la empresa">
             </div>
             
         </section>
 
-        <section id="servicios">
-            <h3>ESPECIALIDADES</h3>
-            <h2>Áreas de Práctica y Peritaje</h2>
-            <p>Cuatro pilares fundamentales con atención personalizada y seguimiento continuo.</p>
+        <div id="servicios">
+            <h3 class="subtitulo">ESPECIALIDADES</h3>
+            <h2 class="titulo-seccion">Áreas de Práctica y Peritaje</h2>
+            <p class="descripcion-seccion">Cuatro pilares fundamentales con atención personalizada y seguimiento continuo.</p>
 
             <div>
-                <section>
+                <section class="servicio">
                     <img src="./img/asesoria-penal.jpg" alt="Asesoria Penal">
                     <h4>Ligitio en Tribunales</h4>
                     <p>Representación técnica en audiencias, recursos de apelación y defensa constitucional.</p>
@@ -66,7 +78,7 @@
                     <p> Fuente: <a href="#">Flaticon-Hilmy Abiyyu A.</a></p>
                 </section>
             </div>
-        </section>
+        </div>
         
         <section id="galeria">
             <h3>RECORRIDO VISUAL</h3>

@@ -4,13 +4,34 @@
     --color-etiqueta: #ffbe4d;
     --color-boton: #e4980b;
     --color-mostaza-subtitulos: #f19c26;
+    --color-titulos: #f9f7f3;
 
 }
 
-.body{
-    font-family: 'Monserrat', sans-serif;
-    background-color: var(--color-fondo);
-    color: #fff;
+* {
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0e1729;
+    color: #e9edf5;
+    line-height: 1.6;
+    }
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+header{
+    background-color: #0b1425;
+    padding: 15px 10%;
+    border-bottom: 1px solid #273449;
+}
+
+
+
+
