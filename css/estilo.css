@@ -21,16 +21,50 @@ body {
     line-height: 1.6;
     }
 
+    /*encabezado*/
 a {
     text-decoration: none;
     color: inherit;
 }
 
-header{
+header {
     background-color: #0b1425;
     padding: 15px 10%;
     border-bottom: 1px solid #273449;
 }
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img {
+    width: 15px;
+}
+
+.logo h1 {
+    font-size: 14px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    font-size: 10px;
+    color: #cbd3df;
+}
+
+/*inicio de pagina*/
 
 
 
