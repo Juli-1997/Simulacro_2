@@ -7,32 +7,39 @@
     <title>Simulacro | HTML</title>
 </head>
 
-<body >
-    <header>
-        <nav>
+<body>
+    <header class="container-fluid py-3">
+        <nav class="navbar navbar-expand-lg bg-white shadow-sm rounded-3 px-3">
             <div class="logo">
                 <img src="./img/logo.png" alt="Logo de la empresa">
-                <h1>Lex & Order</h1>
+                <h1>Lex & Orden</h1>
             </div>
             <ul class="nav-links">
-                <li><a href="#">Servicios</a></li>
-                <li><a href="#">Galería</a></li>
-                <li><a href="#">Proceso</a></li>
-                <li><a href="#">Reseñas</a></li>
-                <li><a href="#">Contactos</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#reseñas">Reseñas</a></li>
+                <li><a href="#contacto">Contactos</a></li>
             </ul>
 
     </header>
 
     <main>
         <section>
-            <span class="text-uppercase">ASESORIA PENAL & INVESTIGACIÓN PRIVADA</span>
+            <div>
+                <span class="text-uppercase">ASESORIA PENAL & INVESTIGACIÓN PRIVADA</span>
             <h1>Defensa estratégica respaldada por evidencia real</h1>
             <p>Combinamos rigor judicial, peritaje policial y análisis investigativo 
                 para proteger tus derechos en cada etapa del proceso legal.</p>
+            </div>
+
+            <div>
+                <img src="./img/courthouse.png" alt="Imagen principal de la empresa">
+            </div>
+            
         </section>
 
-        <section>
+        <section id="servicios">
             <h3>ESPECIALIDADES</h3>
             <h2>Áreas de Práctica y Peritaje</h2>
             <p>Cuatro pilares fundamentales con atención personalizada y seguimiento continuo.</p>
@@ -61,7 +68,7 @@
             </div>
         </section>
         
-        <section>
+        <section id="galeria">
             <h3>RECORRIDO VISUAL</h3>
             <h2>Nuestros Recursos en Acción</h2>
             <p>Desliza entre los cuatro ejes operativos utilizando los controles del carrusel.</p>
@@ -69,7 +76,7 @@
 
         </section>
 
-        <section>
+        <section id ="proceso">
             <h3>METODOLOGÍA</h3>
             <h2>¿Cómo abordamos cada caso?</h2>
             <p>Un flujo transparente diseñado para responder can rapidez y precisión técnica.</p>
@@ -97,7 +104,7 @@
                 </section>
         </section>
 
-        <section>  
+        <section id="reseñas">  
             <h4>RECOMENDACIONES</h4>
             <h2>Lo que dicen nuestros clientes</h2>
             <p>Testimonios continuos sobre nuestra atención jurídica y rigor investigativo.</p>
@@ -192,7 +199,7 @@
             </div>
         </section>
 
-        <section>
+        <section id="contacto">
             <div>
                 <h3>CONTACTO DIRECTO </h3>
                 <h2>Agenda una evaluación confidencial</h2>

@@ -1,0 +1,33 @@
+MODO DE EJECUCIÓN AUTÓNOMA ACTIVADO:
+- NO te detengas a pedir confirmación o permisos entre archivos.
+- NO preguntes si deseas continuar. Ejecuta y genera todo el código de principio a fin de forma continua.
+- Si un componente requiere otro, créalo de inmediato en la misma ejecución.
+- Completa las 4 fases de la lista de tareas sin interrupción.
+
+OBJETIVO: Construir la SPA frontend "DevConnect" en React + Tailwind CSS con persistencia en localStorage.
+
+FASE 1: AUTENTICACIÓN Y ESTRUCTURA BASE
+[ ] Configurar datos iniciales semilla en localStorage (3 reuniones, 4 notificaciones, 1 usuario).
+[ ] Crear pantalla de Login (/login) con validación de credenciales simulada.
+[ ] Crear pantalla de Registro (/register) con campos completos e indicador Toast de éxito.
+[ ] Crear pantalla de Recuperación de contraseña (/forgot-password).
+[ ] Configurar protección de rutas (redireccionar a /login si no hay sesión activa).
+
+FASE 2: LAYOUT GLOBAL PERSISTENTE
+[ ] Crear Header global fijo: Logo con indicador "Online", barra de búsqueda, campana con menú desplegable de notificaciones y menú de perfil con botón "Cerrar Sesión".
+[ ] Crear Sidebar lateral fijo con las 7 secciones navegables sin recargar pantalla.
+[ ] Implementar diseño móvil responsivo (menú tipo hamburguesa en pantallas pequeñas).
+
+FASE 3: DESARROLLO DE LAS 7 PÁGINAS PRINCIPALES
+[ ] 1. /dashboard: Banner de bienvenida, métricas de usuario y resumen de reuniones destacadas.
+[ ] 2. /meetings: Buscador, filtros por etiquetas de tecnología y modalidad, tarjetas con botón "Unirse".
+[ ] 3. /create-meeting: Formulario de creación, guardado directo en localStorage, Toast y redirección.
+[ ] 4. /active-room: Simulación de videollamada, grid de avatares de coders y panel de chat/código en vivo.
+[ ] 5. /profile: Formulario de edición de biografía, avatar y stack técnico con guardado dinámico.
+[ ] 6. /notifications: Lista completa de alertas con pestañas "Todas" / "No leídas" y acciones de borrado.
+[ ] 7. /settings: Panel de ajustes con switch de modo Claro/Oscuro e idioma.
+
+FASE 4: CONEXIONES Y PRUEBAS FINALES
+[ ] Conectar el botón "Unirse a la Sala" para que navegue directamente a /active-room cargando los datos del evento.
+[ ] Conectar el botón "Cerrar Sesión" del menú de usuario para que limpie localStorage/sessionStorage y envíe a /login.
+[ ] Verificar que no existan rutas rotas o pantallas en blanco en ninguna de las 7 páginas.

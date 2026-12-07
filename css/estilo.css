@@ -1,0 +1,16 @@
+:root{
+    --color-fondo: #1900a775;
+    --color-azul-claro: #3245be;
+    --color-etiqueta: #ffbe4d;
+    --color-boton: #e4980b;
+    --color-mostaza-subtitulos: #f19c26;
+
+}
+
+.body{
+    font-family: 'Monserrat', sans-serif;
+    background-color: var(--color-fondo);
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
