@@ -4,11 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/estilo.css">
-    <title>Simulacro | HTML</title>
+    <title>Simulacro | HTML & CSS</title>
 </head>
 
 <body style="font-family: 'Monserrat', sans-serif; background-color: var(--color-fondo); color: var(--color-titulos); line-height: 1.6;">
-
     <header class="container-fluid py-3">
         <nav class="navbar navbar-expand-lg bg-white shadow-sm rounded-3 px-3">
             <div class="logo">
@@ -58,24 +57,31 @@
 
             <div>
                 <section class="servicio">
-                    <img src="./img/asesoria-penal.jpg" alt="Asesoria Penal">
+                    <img src="./img/courthouse.png" alt="Asesoria Penal">
                     <h4>Ligitio en Tribunales</h4>
                     <p>Representación técnica en audiencias, recursos de apelación y defensa constitucional.</p>
-                    <p> Fuente: <a href="#">Flaticon-Hilmy Abiyyu A.</a></p>
+                    <p class="fuente"> Fuente: <a href="#">Flaticon-Hilmy Abiyyu A.</a></p>
                 </section>  
 
-                <section>
-                    <img src="./img/investigacion-privada.jpg" alt="Investigación Privada">
+                <section class="servicio">
+                    <img src="./img/detective.png" alt="Investigación Privada">
                     <h4>Investigación Privada</h4>
                     <p>Recolección lícita de pruebas, reconstrucción de hechos y análisis decomental.</p>
-                    <p> Fuente: <a href="#">Flaticon-Hilmy Abiyyu A.</a></p>
+                    <p class="fuente"> Fuente: <a href="#">Flaticon-Hilmy Abiyyu A.</a></p>
                 </section>
 
-                <section>
-                    <img src="./img/peritaje-policial.jpg" alt="Peritaje Policial">
+                <section class="servicio">
+                    <img src="./img/policeman.png" alt="Auditoría Policial">
+                    <h4>Auditoría Policial</h4>
+                    <p>Revisión de cadenas de custodia y cumplimiento de protocolos.</p>
+                    <p class="fuente"> Fuente: <a href="#">Flaticon-Hilmy Abiyyu A.</a></p>
+                </section>
+
+                <section class="servicio">
+                    <img src="./img/handcuffs.png" alt="Peritaje Policial">
                     <h4>Defensa Penal Urgente</h4>
                     <p>Asistencia inmediata ante detenciones, medidas cautelares y procesos penales.</p>
-                    <p> Fuente: <a href="#">Flaticon-Hilmy Abiyyu A.</a></p>
+                    <p class="fuente"> Fuente: <a href="#">Flaticon-Hilmy Abiyyu A.</a></p>
                 </section>
             </div>
         </div>
@@ -84,9 +90,75 @@
             <h3>RECORRIDO VISUAL</h3>
             <h2>Nuestros Recursos en Acción</h2>
             <p>Desliza entre los cuatro ejes operativos utilizando los controles del carrusel.</p>
-            --Carrusel de imágenes--
+             
+            <div class="carrusel">
+
+                <div class="contenido-carrusel diapositiva">
+
+                    <img src="./img/courthouse.png" alt="Sede judicial">
+
+                    <div class="texto-carrusel">
+                        <h4>01. Sede Judicial</h4>
+                        <p>Estrategia procesal sólida ante juzgados y tribunales colegiados.</p>
+                        <p class="fuente">Fuente: Flaticon - Hilmy A. (Imagen)</p>
+                    </div>
+
+                </div>
+
+                <div class="contenido-carrusel diapositiva">
+
+                    <img src="./img/investigacion-privada.jpg" alt="Investigación privada">
+
+                    <div class="texto-carrusel">
+                        <h4>02. Investigación Privada</h4>
+                        <p>Recolección de pruebas y análisis investigativo de los hechos.</p>
+                        <p class="fuente">Fuente: Flaticon - Hilmy A. (Imagen)</p>
+                    </div>
+
+                </div>
+
+                <div class="contenido-carrusel diapositiva">
+
+                    <img src="./img/peritaje-policial.jpg" alt="Peritaje policial">
+
+                    <div class="texto-carrusel">
+                        <h4>03. Peritaje Policial</h4>
+                        <p>Análisis de evidencias, procedimientos y cadenas de custodia.</p>
+                        <p class="fuente">Fuente: Flaticon - Hilmy A. (Imagen)</p>
+                    </div>
+
+                </div>
+
+                <div class="contenido-carrusel diapositiva">
+
+                    <img src="./img/defensa-penal.jpg" alt="Defensa penal">
+
+                    <div class="texto-carrusel">
+                        <h4>04. Defensa Penal</h4>
+                        <p>Asistencia especializada para proteger los derechos de nuestros clientes.</p>
+                        <p class="fuente">Fuente: Flaticon - Hilmy A. (Imagen)</p>
+                    </div>
+
+                </div>
+
+                <button class="control-carrusel control-anterior" type="button">&#10094;</button>
+
+                <button class="control-carrusel control-siguiente" type="button">&#10095;</button>
+
+            </div>
+
+            <div class="indicadores">
+                <span class="activo"></span>
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
 
         </section>
+
+
+        -----------------------------------------------------------------
 
         <section id ="proceso">
             <h3>METODOLOGÍA</h3>
@@ -94,7 +166,7 @@
             <p>Un flujo transparente diseñado para responder can rapidez y precisión técnica.</p>
 
             <div>
-                <section>
+                <section class="servicio">
                     <h1>01</h1>
                     <h3>Diagnóstico Inicial</h3>
                     <p>Evaluaamos la carpeta de investigación, antecedentes y riesgos procesales inmediatos.</p>
